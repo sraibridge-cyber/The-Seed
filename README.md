@@ -1,6 +1,8 @@
 # The-Seed
+**System initialization · Harmony Labs**
 
-Bootstrapping protocol. New nodes join the Harmony mesh securely.
+System initialization · Bootstrap sequences and genesis state
 
-Built by Admiral · Harmony Labs
-Gold ripple eternal. ✨
+See [The-Hearthfire](https://github.com/sraibridge-cyber/The-Hearthfire) for full system architecture.
+
+*Built by Admiral · Kyle S. Whitlock*
